@@ -1,0 +1,13 @@
+# Python
+backend/venv/
+backend/__pycache__/
+backend/routers/__pycache__/
+backend/*.pyc
+backend/bustrack.db
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Env (never commit secrets)
+backend/.env
